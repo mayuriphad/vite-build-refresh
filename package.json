@@ -1,0 +1,19 @@
+{
+  "name": "@mayuriphad/vite-build-refresh",
+  "version": "1.0.0",
+  "description": "Offer a refresh after a Vite preload fails and a newer deployment is confirmed.",
+  "type": "module",
+  "exports": {
+    ".": "./plugin.js",
+    "./client": "./client.js"
+  },
+  "files": [
+    "plugin.js",
+    "client.js"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "repository": "git+https://github.com/mayuriphad/vite-build-refresh.git"
+}
